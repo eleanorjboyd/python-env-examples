@@ -1,0 +1,10 @@
+[project]
+name = "uv-venv-example"
+version = "0.1.0"
+description = "Example project using uv virtual environment"
+requires-python = ">=3.9"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
