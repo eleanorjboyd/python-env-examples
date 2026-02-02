@@ -19,18 +19,22 @@ pip install poetry
 # Install dependencies and create virtual environment
 poetry install
 
-# Activate the virtual environment
-poetry shell
+# Activate the virtual environment (Poetry 2.0+)
+# Get the activation command
+poetry env activate
+
+# Or on macOS/Linux, activate directly
+source $(poetry env info --path)/bin/activate
 ```
 
 ## Usage
 
 ```bash
-# Run the script (inside poetry shell)
-python print_env.py
-
-# Or run without activating
+# Run commands using poetry run (recommended)
 poetry run python print_env.py
+
+# Or if you've activated the environment
+python print_env.py
 ```
 
 ## Notes

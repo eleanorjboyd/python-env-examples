@@ -1,0 +1,39 @@
+{
+  "python-envs.pythonProjects": [
+    {
+      "path": "conda-env",
+      "envManager": "ms-python.python:conda",
+      "packageManager": "ms-python.python:conda"
+    },
+    {
+      "path": "global-env",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    },
+    {
+      "path": "pipenv-env",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    },
+    {
+      "path": "poetry-env",
+      "envManager": "ms-python.python:poetry",
+      "packageManager": "ms-python.python:poetry"
+    },
+    {
+      "path": "pyenv-env",
+      "envManager": "ms-python.python:pyenv",
+      "packageManager": "ms-python.python:pip"
+    },
+    {
+      "path": "standard-venv",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    },
+    {
+      "path": "uv-venv",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
+}
