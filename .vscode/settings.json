@@ -12,7 +12,7 @@
     },
     {
       "path": "pipenv-env",
-      "envManager": "ms-python.python:venv",
+      "envManager": "ms-python.python:pipenv",
       "packageManager": "ms-python.python:pip"
     },
     {
